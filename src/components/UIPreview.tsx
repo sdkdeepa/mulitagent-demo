@@ -227,12 +227,6 @@ export default function UIPreview({ isLight }: { isLight?: boolean }) {
         <LocaleSection locale="ar-SA" isLight={isLight} />
         <LocaleSection locale="de-DE" isLight={isLight} />
       </div>
-
-      {/* Talk track */}
-      <div className={`mx-6 mb-6 p-3 rounded-lg text-xs font-mono leading-relaxed border ${isLight ? 'bg-slate-50 border-slate-200 text-slate-500' : 'bg-zinc-950/60 border-zinc-700 text-zinc-400'}`}>
-        💡 <strong className={isLight ? 'text-zinc-700' : 'text-zinc-200'}>Talk track:</strong>{' '}
-        &quot;The broken card looks fine in English — but in Arabic the layout is LTR when it should be RTL, the price shows dollars with no formatting, and the button clips the text. The Fixer Agent produces one corrected component that works across all three locales automatically.&quot;
-      </div>
     </div>
   );
 }
