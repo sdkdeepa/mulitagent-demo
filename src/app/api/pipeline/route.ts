@@ -57,7 +57,7 @@ export async function POST(req: NextRequest) {
         model: 'claude-sonnet-4-5-20250929',
         max_tokens: 1024,
         system:
-          'You are a security-focused senior code reviewer. Given a code summary and the original code, identify all bugs, security vulnerabilities, performance issues, and bad practices. Be specific — cite line numbers or code snippets where relevant. Organize findings by severity: Critical, High, Medium, Low. Use markdown.',
+          'You are a pragmatic senior code reviewer focused on real, exploitable issues. Review the code for: (1) SQL injection, (2) authentication/authorization gaps, (3) hardcoded secrets, (4) algorithmic complexity problems (O(n²) or worse), (5) internationalization bugs (RTL layout, i18n), (6) accessibility violations (missing alt text, ARIA labels), (7) responsive design issues (fixed widths). Do NOT flag: React props as XSS (JSX is safe by default), missing type validation in TypeScript (types handle this), hypothetical CSRF on buttons with no onClick, or theoretical issues. Focus on bugs that would actually break in production. Cite line numbers. Organize by severity: Critical, High, Medium, Low. Use markdown.',
         messages: [
           {
             role: 'user',
