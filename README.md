@@ -2,12 +2,12 @@
 
 Production-grade code review using sequential agent 
 orchestration with context compression.
-```
 
-2. **Architecture diagram** (even a simple one)
+# Architecture diagram
+
 ```
 ┌─────────────┐
-│   Reader    │  GPT-4o-mini: Summarizes code
+│   Reader    │  GPT-4o-mini Summarizes code
 │   Agent     │  (500 lines → 50 lines)
 └──────┬──────┘
        │
@@ -20,7 +20,7 @@ orchestration with context compression.
 │   Fixer     │  Generates fix suggestions
 │   Agent     │  (Human reviews + applies)
 └─────────────┘
-
+```
 ## Features
 - Sequential agent orchestration (not parallel)
 - Context compression (Reader → Reviewer)
