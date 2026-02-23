@@ -31,4 +31,3 @@ orchestration with context compression.
 ## Author
 Deepa Subramanian  - Google Developer Expert | Engineering Leadership  
 Newsletter: [AI Architecture Weekly](https://www.linkedin.com/newsletters/ai-architecture-weekly-7429772103693783041/)
-Forum: [AI Platform & Architecture Forum](https://luma.com/calendar/cal-zy6lGe7Aox9CPaF) (starting March 5)
